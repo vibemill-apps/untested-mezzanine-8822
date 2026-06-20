@@ -86,7 +86,7 @@ export default function ChatPage() {
   };
 
   return (
-    <div className="flex flex-col h-screen bg-white dark:bg-gray-900">
+    <div className="flex flex-col h-screen bg-white dark:bg-gray-800">
       <ChatHeader onClear={clearChat} />
 
       <div className="flex-1 overflow-y-auto px-4 py-4">

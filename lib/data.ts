@@ -22,3 +22,4 @@ export const SUGGESTED_PROMPTS = [
   "Walk me through solving a quadratic equation",
 ];
 // not sure why
+// trying
